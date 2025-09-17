@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|c:\\users\\benjamin.dmakangwa\\source\\repos\\temperatureconvertermaui\\temperatureconvertermaui\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|solutionrelative:temperatureconvertermaui\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|c:\\users\\benjamin.dmakangwa\\source\\repos\\temperatureconvertermaui\\temperatureconvertermaui\\models\\converttemperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|solutionrelative:temperatureconvertermaui\\models\\converttemperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|c:\\users\\benjamin.dmakangwa\\source\\repos\\temperatureconvertermaui\\temperatureconvertermaui\\view\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|solutionrelative:temperatureconvertermaui\\view\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|c:\\users\\benjamin.dmakangwa\\source\\repos\\temperatureconvertermaui\\temperatureconvertermaui\\view\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|solutionrelative:temperatureconvertermaui\\view\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|c:\\users\\benjamin.dmakangwa\\source\\repos\\temperatureconvertermaui\\temperatureconvertermaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|solutionrelative:temperatureconvertermaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|c:\\users\\benjamin.dmakangwa\\source\\repos\\temperatureconvertermaui\\temperatureconvertermaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|solutionrelative:temperatureconvertermaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|c:\\users\\benjamin.dmakangwa\\source\\repos\\temperatureconvertermaui\\temperatureconvertermaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F7EAFA52-0F79-4B2F-A296-5AFE87E01451}|TemperatureConverterMaui\\TemperatureConverterMaui.csproj|solutionrelative:temperatureconvertermaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 210,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\AppShell.xaml",
+              "RelativeDocumentMoniker": "TemperatureConverterMaui\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\AppShell.xaml",
+              "RelativeToolTip": "TemperatureConverterMaui\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-17T18:44:50.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConvertTemperature.cs",
+              "DocumentMoniker": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\Models\\ConvertTemperature.cs",
+              "RelativeDocumentMoniker": "TemperatureConverterMaui\\Models\\ConvertTemperature.cs",
+              "ToolTip": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\Models\\ConvertTemperature.cs",
+              "RelativeToolTip": "TemperatureConverterMaui\\Models\\ConvertTemperature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:54:16.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "TemperatureConverterMaui\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "TemperatureConverterMaui\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwF0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:53:12.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\App.xaml",
+              "RelativeDocumentMoniker": "TemperatureConverterMaui\\App.xaml",
+              "ToolTip": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\App.xaml",
+              "RelativeToolTip": "TemperatureConverterMaui\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-17T16:48:41.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "TemperatureConverterMaui\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\MauiProgram.cs",
+              "RelativeToolTip": "TemperatureConverterMaui\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:48:36.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\View\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "TemperatureConverterMaui\\View\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\View\\MainPage.xaml.cs",
+              "RelativeToolTip": "TemperatureConverterMaui\\View\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:48:26.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\View\\MainPage.xaml",
+              "RelativeDocumentMoniker": "TemperatureConverterMaui\\View\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\benjamin.dmakangwa\\source\\repos\\TemperatureConverterMaui\\TemperatureConverterMaui\\View\\MainPage.xaml",
+              "RelativeToolTip": "TemperatureConverterMaui\\View\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-17T16:48:01.74Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
